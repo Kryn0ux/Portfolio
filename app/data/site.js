@@ -435,7 +435,16 @@ export const site = {
 
   stackLog: [
     {
-      time: '2025 - Present',
+      time: '2026 - Present',
+      event: [
+        'Information System Analyst 1 (Full-Stack Developer) at City of Baguio under City Mayor\'s Office | Management Information Technology Division (MITD)',
+        'Developed the ECOSWIMS website for the City General Services Office (GSO) of Baguio City, a waste management tracking system.',
+        'Development team member for the church website at Guiding Light Christian Church Baguio City.',
+        'Debugging and developing websites.',
+      ],
+    },
+    {
+      time: '2025 - 2026',
       event:
         'Information System Analyst 1 (Web Developer) at Baguio City LGU — full-stack delivery, UI/UX, QA on releases, and maintenance of web systems for daily operations. | Turning stakeholder requirements into interfaces, APIs, and docs the team can own. | Fixing bugs, shipping enhancements, and validating flows before go-live.',
     },

@@ -7,7 +7,7 @@
   
 
 
-![Pixel art banner](https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/assets/banner.gif)
+![Pixel art banner](https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/main/assets/banner.gif)
 
   
   
@@ -15,7 +15,7 @@
 
 ![Open for work](https://img.shields.io/badge/status-open%20for%20work%20%26%20collabs-34d399?style=for-the-badge&labelColor=0d1117)![Focus](https://img.shields.io/badge/focus-full--stack%20web-64748b?style=for-the-badge&labelColor=0d1117)  
   
-[![View portfolio](https://img.shields.io/badge/Portfolio-projects%2C%20stack%20%26%20contact-10b981?style=for-the-badge&labelColor=0d1117&logo=firefoxbrowser&logoColor=white)](https://devkyleofficial.github.io/Kyle-Portfolio/)  
+[![View portfolio](https://img.shields.io/badge/Portfolio-projects%2C%20stack%20%26%20contact-10b981?style=for-the-badge&labelColor=0d1117&logo=firefoxbrowser&logoColor=white)](https://kryn0ux.github.io/Portfolio/)  
 Full-Stack Developer · QA & Testing · UI/UX & Creative Tools — see portfolio ↑
 
 
@@ -49,22 +49,22 @@ JavaScript · Java · Vue · Nuxt · HTML/CSS · TypeScript · Photoshop · Adob
 
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kyn0uX&show_icons=true&bg_color=135,0a1410,0d1117,0f1a14&border_color=2d6a4f&border_radius=14&title_color=34d399&icon_color=34d399&text_color=e2e8f0&ring_color=10b981&card_width=520)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kryn0ux&show_icons=true&bg_color=135,0a1410,0d1117,0f1a14&border_color=2d6a4f&border_radius=14&title_color=34d399&icon_color=34d399&text_color=e2e8f0&ring_color=10b981&card_width=520)
 
   
 
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Kyn0uX&background=135,0a1410,0d1117,0f1a14&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&card_width=520&card_height=165&cache_seconds=86400)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Kryn0ux&background=135,0a1410,0d1117,0f1a14&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&card_width=520&card_height=165&cache_seconds=86400)
 
   
 
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyn0uX&langs_count=6&layout=compact&bg_color=135,0a1410,0d1117,0f1a14&border_color=2d6a4f&border_radius=14&title_color=34d399&text_color=e2e8f0&card_width=520)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kryn0ux&langs_count=6&layout=compact&bg_color=135,0a1410,0d1117,0f1a14&border_color=2d6a4f&border_radius=14&title_color=34d399&text_color=e2e8f0&card_width=520)
 
   
 
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kyn0uX&bg_color=0d1117&color=e2e8f0&line=34d399&point=10b981&area=true&area_color=34d399&hide_border=false&height=180)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kryn0ux&bg_color=0d1117&color=e2e8f0&line=34d399&point=10b981&area=true&area_color=34d399&hide_border=false&height=180)
 
 
 
@@ -165,7 +165,7 @@ Quality Assurance (QA) · Debugging · Web Security · Web Vulnerability Assessm
 
 
 
-![Contribution snake](https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg)
+![Contribution snake](https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/output/github-contribution-grid-snake.svg)
 
 powered by [Platane/snk](https://github.com/Platane/snk)
 
@@ -178,7 +178,7 @@ powered by [Platane/snk](https://github.com/Platane/snk)
 
 
 
-[![GitHub](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg)](https://github.com/Kyn0uX)
+[![GitHub](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg)](https://github.com/Kryn0ux)
  
 [![LinkedIn](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg)](https://www.linkedin.com/in/kylejoshuanoelalvaro/)
  

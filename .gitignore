@@ -6,6 +6,9 @@
 .cache
 dist
 
+# Keep the published GitHub Pages files at the repo root tracked:
+# index.html, 200.html, 404.html, _payload.json, .nojekyll, _nuxt/, uploads/, textures/
+
 # Node dependencies
 node_modules
 

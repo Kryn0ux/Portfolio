@@ -35,7 +35,7 @@ export const site = {
     ],
   },
   email: 'kydev1323@gmail.com',
-  github: 'https://github.com/Kyn0uX',
+  github: 'https://github.com/Kryn0ux',
   linkedin: 'https://www.linkedin.com/in/kylejoshuanoelalvaro/',
   location: 'Baguio City, Philippines',
   /** IANA timezone — Philippines uses Asia/Manila (PHT, UTC+8, no daylight saving). */
@@ -221,7 +221,7 @@ export const site = {
       image: '/uploads/Projects/tictactoe.webp',
       button: {
         label: 'Play',
-        url: 'https://kyn0ux.github.io/Titactoe-Game/',
+        url: 'https://kryn0ux.github.io/Titactoe-Game/',
       },
     },
   ],

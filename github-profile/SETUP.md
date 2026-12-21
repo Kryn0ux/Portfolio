@@ -1,10 +1,10 @@
-# GitHub profile repo (`Kyn0uX/Kyn0uX`)
+# GitHub profile repo (`Kryn0ux/Kryn0ux`)
 
-Copy everything in this folder to a **public** repository named **`Kyn0uX`** (same as your GitHub username).
+Copy everything in this folder to a **public** repository named **`Kryn0ux`** (same as your GitHub username).
 
 ## 1. Create the repo
 
-1. On GitHub: **New repository** → name `Kyn0uX` → public → add a README (or push this folder).
+1. On GitHub: **New repository** → name `Kryn0ux` → public → add a README (or push this folder).
 2. Push these files so the root contains:
    - `README.md`
    - `.github/workflows/generate-snake.yml`
@@ -17,8 +17,8 @@ After the first push:
 1. Open **Actions** → **Generate contribution snake** → **Run workflow**.
 2. The workflow writes animated SVGs to the **`output`** branch.
 3. Your `README.md` already points at:
-   - `https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg`
-   - `https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake-dark.svg`
+   - `https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/output/github-contribution-grid-snake.svg`
+   - `https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/output/github-contribution-grid-snake-dark.svg`
 
 Snake colors match your portfolio (emerald). It re-runs daily at midnight UTC.
 
@@ -33,7 +33,7 @@ To use official **Kirokaze** art (e.g. [City Builder](https://www.deviantart.com
 
 The README uses:
 
-`https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/assets/banner.gif`
+`https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/main/assets/banner.gif`
 
 ## 4. Sync with this project
 

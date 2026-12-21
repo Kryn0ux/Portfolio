@@ -17,15 +17,15 @@ function readmeToHtml(markdown) {
 
 let source = readFileSync(readmePath, 'utf8')
 source = source.replace(
-  'https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/main/assets/banner.gif',
+  'https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/main/assets/banner.gif',
   'assets/banner.gif',
 )
 source = source.replaceAll(
-  'https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake-dark.svg',
+  'https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/output/github-contribution-grid-snake-dark.svg',
   SNAKE_PREVIEW,
 )
 source = source.replaceAll(
-  'https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg',
+  'https://raw.githubusercontent.com/Kryn0ux/Kryn0ux/output/github-contribution-grid-snake.svg',
   SNAKE_PREVIEW,
 )
 
@@ -39,7 +39,7 @@ const html = `<!DOCTYPE html>
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
-  <title>Kyn0uX — GitHub profile README preview</title>
+  <title>Kryn0ux — GitHub profile README preview</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.8.1/github-markdown-dark.min.css" />
   <style>
     body {

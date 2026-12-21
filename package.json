@@ -7,6 +7,7 @@
     "dev": "nuxt dev",
     "dev:clean": "nuxt cleanup && nuxt dev",
     "generate": "nuxt generate",
+    "publish:pages": "node scripts/publish-github-pages.mjs",
     "preview": "nuxt preview",
     "preview:profile": "node scripts/preview-github-profile.mjs",
     "optimize:media": "node scripts/optimize-media.mjs",

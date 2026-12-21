@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path'
 const rootDir = dirname(fileURLToPath(import.meta.url))
 const publicDir = resolve(rootDir, 'public')
 const baseURL = process.env.NUXT_APP_BASE_URL
-  || (process.env.NODE_ENV === 'production' ? '/Kyle-Portfolio/' : '/')
+  || (process.env.NODE_ENV === 'production' ? '/Portfolio/' : '/')
 const isDev = process.env.NODE_ENV === 'development'
 
 /** Baseline HTTP security headers (static + SSR). CSP kept relaxed for Nuxt/Vite + Google Fonts. */
@@ -51,7 +51,7 @@ export default defineNuxtConfig({
       ],
       htmlAttrs: {},
       link: [
-        { rel: 'icon', type: 'image/png', href: '/uploads/Favi.png' },
+        { rel: 'icon', type: 'image/png', href: `${baseURL}uploads/Favi.png` },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

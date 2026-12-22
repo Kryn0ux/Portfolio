@@ -193,14 +193,14 @@ export const site = {
     {
       id: 'glcc-web-revamp',
       name: 'GLCC Website Revamp',
-      tag: 'website revamp',
+      tag: 'contributor',
       year: '2026',
+      role: 'One of the developers on the team.',
       summary:
-        'Modern redesign of the Guiding Light Christian Church Baguio website — Sunday services, sermons, visit planning, and giving in a clearer contemporary layout.',
+        'Contributed to the modern redesign of the Guiding Light Christian Church Baguio website. Team work covering Sunday services, sermons, visit planning, and giving in a clearer contemporary layout.',
       stack: ['Astro', 'JavaScript', 'TypeScript', 'HTML', 'CSS'],
       image: '/uploads/Projects/glcc-web-revamp-nav.webp',
       imagePosition: 'top',
-      github: 'https://github.com/glcc-ph/glcc-web-revamp-static',
     },
     {
       id: 'ecoswims',
@@ -208,7 +208,7 @@ export const site = {
       tag: 'full-stack',
       year: '2026',
       summary:
-        "EcoSwims Web System — aggregated solid-waste intake, collection volumes, and sorted-material movement for monitoring and analysis.",
+        'EcoSwims Web System — aggregated solid-waste intake, collection volumes, and sorted-material movement for monitoring and analysis.',
       stack: ['Nuxt', 'Vue', 'Node.js', 'JavaScript', 'Tailwind CSS', 'Laravel'],
       image: '/uploads/Projects/Ecoswims.webp',
     },
@@ -450,8 +450,8 @@ export const site = {
       time: '2026 - Present',
       event: [
         'Information System Analyst 1 (Full-Stack Developer) at City of Baguio under City Mayor\'s Office | Management Information Technology Division (MITD)',
-        'Developed the ECOSWIMS website for the City General Services Office (GSO) of Baguio City, a waste management tracking system.',
-        'Development team member for the church website at Guiding Light Christian Church Baguio City.',
+        'Solo full-stack developer for the ECOSWIMS website for the City General Services Office (GSO) of Baguio City, a waste management tracking system.',
+        'Contributor on the development team for the Guiding Light Christian Church website revamp in Baguio City.',
         'Debugging and developing websites.',
       ],
     },

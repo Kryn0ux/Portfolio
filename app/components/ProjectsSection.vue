@@ -90,6 +90,12 @@ function closeFloatModal() {
             <h3 class="mt-2 font-display text-xl font-bold text-slate-100 group-hover:text-emerald-400">
               {{ project.name }}
             </h3>
+            <p
+              v-if="project.role"
+              class="mt-2 text-sm font-medium text-emerald-300/90"
+            >
+              {{ project.role }}
+            </p>
             <p class="mt-3 text-sm leading-relaxed text-slate-400">
               {{ project.summary }}
             </p>

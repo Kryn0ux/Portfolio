@@ -35,6 +35,12 @@ const jobs = [
     width: 1200,
     webp: { quality: 85 },
   },
+  {
+    in: join(root, 'public/uploads/Projects/glcc-web-revamp.png'),
+    out: join(root, 'public/uploads/Projects/glcc-web-revamp.webp'),
+    width: 1200,
+    webp: { quality: 85 },
+  },
 ]
 
 for (const job of jobs) {

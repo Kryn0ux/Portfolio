@@ -191,6 +191,17 @@ export const site = {
 
   projects: [
     {
+      id: 'glcc-web-revamp',
+      name: 'GLCC Website Revamp',
+      tag: 'website revamp',
+      year: '2026',
+      summary:
+        'Modern redesign of the Guiding Light Christian Church Baguio website — Sunday services, sermons, visit planning, and giving in a clearer contemporary layout.',
+      stack: ['Astro', 'JavaScript', 'TypeScript', 'HTML', 'CSS'],
+      image: '/uploads/Projects/glcc-web-revamp.webp',
+      github: 'https://github.com/glcc-ph/glcc-web-revamp-static',
+    },
+    {
       id: 'ecoswims',
       name: 'EcoSwims',
       tag: 'full-stack',

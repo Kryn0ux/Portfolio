@@ -198,7 +198,8 @@ export const site = {
       summary:
         'Modern redesign of the Guiding Light Christian Church Baguio website — Sunday services, sermons, visit planning, and giving in a clearer contemporary layout.',
       stack: ['Astro', 'JavaScript', 'TypeScript', 'HTML', 'CSS'],
-      image: '/uploads/Projects/glcc-web-revamp.webp',
+      image: '/uploads/Projects/glcc-web-revamp-nav.webp',
+      imagePosition: 'top',
       github: 'https://github.com/glcc-ph/glcc-web-revamp-static',
     },
     {

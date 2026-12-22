@@ -74,6 +74,7 @@ function closeFloatModal() {
               :src="introReady ? mediaUrl(project.image) : undefined"
               :alt="`${project.name} preview`"
               class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+              :class="project.imagePosition === 'top' ? 'object-top origin-top' : ''"
               loading="lazy"
               @error="onMediaError(project.image)"
             />

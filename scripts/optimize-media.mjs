@@ -37,8 +37,11 @@ const jobs = [
   },
   {
     in: join(root, 'public/uploads/Projects/glcc-web-revamp.png'),
-    out: join(root, 'public/uploads/Projects/glcc-web-revamp.webp'),
-    width: 1200,
+    out: join(root, 'public/uploads/Projects/glcc-web-revamp-nav.webp'),
+    width: 1024,
+    height: 640,
+    fit: 'cover',
+    position: 'top',
     webp: { quality: 85 },
   },
 ]
@@ -47,7 +50,8 @@ for (const job of jobs) {
   await mkdir(dirname(job.out), { recursive: true })
   await sharp(job.in)
     .resize(job.width, job.height, {
-      fit: 'inside',
+      fit: job.fit || 'inside',
+      position: job.position || 'centre',
       withoutEnlargement: true,
     })
     .webp(job.webp)
